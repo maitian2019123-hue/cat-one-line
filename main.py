@@ -1,7 +1,7 @@
 import os
 
-TEXT = "Five stars for snacks, one star for life choices: she stays up editing fictional men while the real king waits by an empty bowl."
+LINE = "Five stars for snacks, one star for life choices: she stays up editing fictional men while the real king waits by an empty bowl."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(TEXT)
+    f.write(LINE + "\n")
